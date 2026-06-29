@@ -1,0 +1,1738 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/fraunces';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/logos/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/logos/favicon-180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>Hammad Butt — Solutions Engineer</title>
+    <meta
+      name="description"
+      content="Solutions Engineer deploying AI products into client environments. Integrations, APIs, and system work that gets them running in production."
+    />
+    <link rel="canonical" href="https://hammadbutt.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hammadbutt.com/" />
+    <meta property="og:site_name" content="Hammad Butt" />
+    <meta property="og:title" content="Hammad Butt — Solutions Engineer" />
+    <meta
+      property="og:description"
+      content="Solutions Engineer deploying AI products into client environments. Integrations, APIs, and system work that gets them running in production."
+    />
+    <meta property="og:image" content="https://hammadbutt.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hammad Butt — Solutions Engineer / Forward Deployed Engineer" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hammad Butt — Solutions Engineer" />
+    <meta
+      name="twitter:description"
+      content="Solutions Engineer deploying AI products into client environments. Integrations, APIs, and system work that gets them running in production."
+    />
+    <meta name="twitter:image" content="https://hammadbutt.com/og.png" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json" is:inline>
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hammad Butt",
+        "jobTitle": "Solutions Engineer",
+        "description": "Solutions Engineer deploying AI products into client environments — integrations, APIs, and system work that get them running in production.",
+        "url": "https://hammadbutt.com/",
+        "email": "mailto:hammadbutt15@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Islamabad",
+          "addressCountry": "PK"
+        },
+        "sameAs": [
+          "https://linkedin.com/in/hammad-butt",
+          "https://github.com/hammadbutt"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Scroll progress indicator -->
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+    <!-- Ambient background layers -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+    <canvas id="bg-particles" class="bg-particles" aria-hidden="true"></canvas>
+
+    <header id="site-header">
+      <nav class="nav-inner" aria-label="Primary navigation">
+        <a href="#hero" class="nav-brand" aria-label="Hammad Butt — home">
+          <img src="/logos/logo.png" alt="Hammad Butt logo" width="76" height="76" />
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+
+      <!-- ===== Hero ===== -->
+      <section id="hero" class="hero">
+        <div class="container hero-content">
+          <h1 class="hero-name">Hammad Butt</h1>
+          <p class="hero-role">Solutions Engineer <span class="sep">/</span> Forward Deployed Engineer</p>
+          <p class="hero-bio">AI&nbsp;products, <span class="hero-bio-accent">deployed&nbsp;and&nbsp;running</span>.</p>
+          <div class="hero-ctas">
+            <a href="/resume.pdf" download="Hammad Butt - Resume.pdf" class="cta-primary">
+              Download Resume
+              <svg class="cta-icon" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 1v9m0 0L3.5 6.5M7 10l3.5-3.5M2 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="cta-secondary">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section id="about" class="section reveal">
+        <div class="container">
+          <h2 class="section-label">About</h2>
+          <p class="about-text">
+            <span class="kw">7+ years</span> of deploying <span class="kw">AI products</span> and handling <span class="kw">integrations</span>,
+            <span class="kw">APIs</span>, and <span class="kw">system work</span> that get them running in production seamlessly.
+            Currently at <strong>Overjet</strong> (<span class="kw">FDA-cleared dental AI</span> used
+            worldwide), and previously at <strong>Afiniti</strong> (<span class="kw">enterprise CX AI</span>), the
+            work has been the same at its core: getting AI products live in real client environments and
+            keeping them reliable. I'm an inventor on a <span class="kw">published AI patent</span>, and I work async
+            with globally distributed teams from <button type="button" class="map-trigger" aria-haspopup="dialog">Islamabad, Pakistan</button>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Experience ===== -->
+      <section id="experience" class="section reveal">
+        <div class="container">
+          <h2 class="section-label">Experience</h2>
+
+          <div class="timeline">
+
+            <!-- Overjet -->
+            <article class="job">
+              <header class="job-header">
+                <div class="job-id">
+                  <img class="job-logo" src="/logos/overjet.png" alt="Overjet logo" width="44" height="44" loading="lazy" />
+                  <div>
+                    <h3 class="job-company">Overjet</h3>
+                    <p class="job-title">
+                      Solutions Engineer
+                      <span class="job-meta-inline">· Remote</span>
+                    </p>
+                  </div>
+                </div>
+                <time class="job-dates" datetime="2025-12">Dec 2025 – Present</time>
+              </header>
+              <div class="role-card">
+                <ul class="bullets">
+                <li>
+                  Deploy Overjet's <span class="kw">FDA-cleared</span> products, including <span class="kw">Vision AI</span> and <span class="kw">IRIS</span>, on-premises for dental
+                  practices and DSOs across the US, UK, and Canada, owning the technical implementation from
+                  scoping through production go-live.
+                </li>
+                <li>
+                  Establish integration with client Practice Management Systems (PMS), including
+                  <span class="kw">Dentrix</span>, <span class="kw">Eaglesoft</span>, and <span class="kw">Open Dental</span>, as well as cloud-based platforms like
+                  <span class="kw">Dentrix Ascend</span>, <span class="kw">Dentrix Enterprise</span>, <span class="kw">Carestack</span>, and <span class="kw">Denticon</span>, validating that patient
+                  records and appointment data flow correctly.
+                </li>
+                <li>
+                  Integrate with imaging systems such as <span class="kw">Dexis</span>, <span class="kw">Carestream</span>, <span class="kw">XDR</span>, and <span class="kw">TigerView</span>, as well as
+                  cloud-based platforms like <span class="kw">SOTA</span> and <span class="kw">XVWeb</span>, validating X-ray data flow and troubleshooting to
+                  ensure reliable production operation.
+                </li>
+                <li>
+                  Run technical scoping sessions with clients, translating their existing setup into a workable
+                  deployment plan.
+                </li>
+                <li>
+                  Handle product configurations and client production issues, automate repetitive steps
+                  through <span class="kw">Python</span> and <span class="kw">BASH</span> scripting.
+                </li>
+                <li>
+                  Build internal tooling and automation where it helps the team, including a utility for running
+                  deployment steps and an ops tool that streamlines configuration work, plus maintain the
+                  documentation and runbooks the team relies on.
+                </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Afiniti -->
+            <article class="job">
+              <header class="job-header">
+                <div class="job-id">
+                  <img class="job-logo" src="/logos/afiniti.png" alt="Afiniti logo" width="44" height="44" loading="lazy" />
+                  <div>
+                    <h3 class="job-company">Afiniti</h3>
+                    <p class="job-title">
+                      Software Engineer
+                      <span class="job-promo">· Promoted L1 → L4</span>
+                      <span class="job-meta-inline">· Hybrid</span>
+                    </p>
+                  </div>
+                </div>
+                <time class="job-dates" datetime="2019-06">Jun 2019 – Dec 2025</time>
+              </header>
+
+              <div class="sub-roles">
+
+                <div class="sub-role">
+                  <span class="sub-role-marker" aria-hidden="true">L4</span>
+                  <div class="sub-role-header">
+                    <span class="sub-role-title">Lead Software Engineer</span>
+                    <time class="sub-role-dates" datetime="2022-07">Jul 2022 – Dec 2025</time>
+                  </div>
+                  <ul class="bullets">
+                    <li>
+                      Worked in the capacity of an <span class="kw">enterprise solutions architect</span>, designing new,
+                      scalable solutions for Afiniti's <span class="kw">AI-driven CX</span> product portfolio and translating
+                      complex business requirements into <span class="kw">technical architecture</span>.
+                    </li>
+                    <li>
+                      Co-invented a <span class="kw">published patent (WO2023244706)</span> for evaluating contact center performance
+                      using simulated contact-agent pairings.
+                    </li>
+                    <li>Mentored junior engineers and coordinated cross-regional delivery as scope grew.</li>
+                  </ul>
+                </div>
+
+                <div class="sub-role">
+                  <span class="sub-role-marker" aria-hidden="true">L3</span>
+                  <div class="sub-role-header">
+                    <span class="sub-role-title">Senior Software Engineer</span>
+                    <time class="sub-role-dates" datetime="2022-02">Feb 2022 – Jul 2022</time>
+                  </div>
+                  <ul class="bullets">
+                    <li>
+                      Led discovery and integration design for larger client deployments, scoping technical
+                      requirements against client environments.
+                    </li>
+                    <li>
+                      Selected for the <span class="kw">GURU task force</span> as the <span class="kw">System Integration &amp; Deployment</span> expert, a
+                      cross-domain team that deep-dives into underperforming accounts to recover value; ran
+                      analyses that identified optimization opportunities and improved deployment performance.
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sub-role">
+                  <span class="sub-role-marker" aria-hidden="true">L2</span>
+                  <div class="sub-role-header">
+                    <span class="sub-role-title">Software Engineer</span>
+                    <time class="sub-role-dates" datetime="2021-02">Feb 2021 – Feb 2022</time>
+                  </div>
+                  <ul class="bullets">
+                    <li>
+                      Owned deployments and integrations independently across client accounts in <span class="kw">EMEA</span> and
+                      <span class="kw">North America</span>, designing integration solutions around each client's existing systems and
+                      operational needs.
+                    </li>
+                    <li>
+                      Integrated Afiniti's platform with client CTI systems, including <span class="kw">Cisco</span>, <span class="kw">Avaya</span>, and
+                      <span class="kw">Genesys</span>, as well as cloud CX platforms such as <span class="kw">Amazon Connect</span>, <span class="kw">Five9</span>, and <span class="kw">Genesys Cloud</span>.
+                    </li>
+                    <li>
+                      Ran <span class="kw">UAT</span> cycles and cutover activities, getting clients to production with minimal
+                      disruption and consistent first-pass acceptance.
+                    </li>
+                    <li>
+                      Looked after production issues and customer-reported complaints on company accounts,
+                      building monitoring and troubleshooting utilities in <span class="kw">Python</span> and <span class="kw">BASH</span> to automate routine
+                      operations and catch issues before they caused downtime.
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sub-role">
+                  <span class="sub-role-marker" aria-hidden="true">L1</span>
+                  <div class="sub-role-header">
+                    <span class="sub-role-title">Analyst Software Engineer</span>
+                    <time class="sub-role-dates" datetime="2019-06">Jun 2019 – Feb 2021</time>
+                  </div>
+                  <ul class="bullets">
+                    <li>
+                      Joined as an Analyst Software Engineer, supporting deployments of Afiniti's enterprise CX
+                      AI and learning the platform end to end.
+                    </li>
+                  </ul>
+                </div>
+
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Patent ===== -->
+      <section id="patent" class="section reveal">
+        <div class="container">
+          <h2 class="section-label">Patent</h2>
+          <div class="patent-card">
+            <div class="patent-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="patent-body">
+              <p class="patent-eyebrow">Inventor · Published Patent</p>
+              <p class="patent-title">
+                Computer-implemented systems and methods for evaluating contact center performance using
+                simulated contact-agent pairings
+              </p>
+              <p class="patent-meta">
+                <a
+                  href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2023244706"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="patent-tag"
+                  aria-label="View patent WO2023244706 on WIPO (opens in new tab)"
+                  >WO2023244706<svg class="patent-tag-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 10.5 10.5 5.5"/><path d="M6.5 5.5h4v4"/></svg></a>
+                Published via WIPO · National filings in the US, Europe, and China
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Skills ===== -->
+      <section id="skills" class="section reveal">
+        <div class="container">
+          <h2 class="section-label">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 class="skill-group-label">Languages &amp; Tools</h3>
+              <div class="skill-tags">
+                <span>Python</span>
+                <span>BASH</span>
+                <span>PostgreSQL</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-label">Infrastructure</h3>
+              <div class="skill-tags">
+                <span>GCP</span>
+                <span>Azure</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-label">Integration &amp; Deployment</h3>
+              <div class="skill-tags">
+                <span>System Integration</span>
+                <span>API Integration</span>
+                <span>Deployment Automation</span>
+                <span>Technical Implementation</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-label">Practice</h3>
+              <div class="skill-tags">
+                <span>Solutions Engineering</span>
+                <span>UAT Management</span>
+                <span>Production Support</span>
+                <span>Internal Tooling &amp; Automation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section id="contact" class="section reveal">
+        <div class="container">
+          <h2 class="section-label">Contact</h2>
+          <div class="contact-wrap">
+            <div class="contact-pitch">
+              <h3 class="contact-heading">Let's build something reliable.</h3>
+              <p class="contact-intro">
+                Open to Solutions Engineering, Forward Deployed, and Implementation Engineering roles.
+              </p>
+            </div>
+            <div class="contact-list" role="list">
+              <a href="mailto:hammadbutt15@gmail.com" class="contact-item" role="listitem">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <span class="contact-value">hammadbutt15@gmail.com</span>
+                <span class="contact-arrow" aria-hidden="true">→</span>
+              </a>
+              <a
+                href="https://linkedin.com/in/hammad-butt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+                role="listitem"
+                aria-label="LinkedIn profile (opens in new tab)"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                </span>
+                <span class="contact-value">linkedin.com/in/hammad-butt</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a
+                href="https://github.com/hammadbutt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+                role="listitem"
+                aria-label="GitHub profile (opens in new tab)"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.46.1-3.05 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.2-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.75.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+                </span>
+                <span class="contact-value">github.com/hammadbutt</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="/resume.pdf" download="Hammad Butt - Resume.pdf" class="contact-item" role="listitem" aria-label="Download resume PDF">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M5 3h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M12 11v6m0 0-2.2-2.2M12 17l2.2-2.2"/></svg>
+                </span>
+                <span class="contact-value">Download PDF</span>
+                <span class="contact-arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        Future section: Projects / Notes would slot in here.
+        <section id="projects" class="section reveal">
+          <div class="container">
+            <h2 class="section-label">Projects</h2>
+            ...
+          </div>
+        </section>
+      -->
+
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© 2026 Hammad Butt</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="mailto:hammadbutt15@gmail.com">Email</a>
+          <a href="https://linkedin.com/in/hammad-butt" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/hammadbutt" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+
+    <dialog id="map-modal" class="map-modal" aria-label="Map of Islamabad, Pakistan">
+      <button type="button" class="map-modal-close" aria-label="Close map">&times;</button>
+      <img src="/logos/map.webp" alt="Map showing Islamabad, Pakistan" fetchpriority="low" />
+    </dialog>
+
+    <script>
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Stagger child elements within each revealing section
+      document.querySelectorAll<HTMLElement>('.reveal').forEach((section) => {
+        section
+          .querySelectorAll<HTMLElement>('.bullets li, .skill-group, .contact-item, .sub-role')
+          .forEach((child, i) => {
+            child.classList.add('stagger-item');
+            child.style.setProperty('--stagger', String(i));
+          });
+      });
+
+      // Scroll-reveal that re-triggers in BOTH directions (scroll down or up).
+      // Elements animate in when entering the viewport and reset once fully out,
+      // so scrolling back up replays the animation.
+      const reveals = document.querySelectorAll<HTMLElement>('.reveal');
+
+      const setupReveals = () => {
+        if (prefersReduced) {
+          reveals.forEach((el) => el.classList.add('revealed'));
+          return;
+        }
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('revealed');
+              } else if (entry.boundingClientRect.top > 0) {
+                // Only reset when the element has left below the fold, so it can
+                // replay on the way back up without flickering as it exits the top.
+                entry.target.classList.remove('revealed');
+              }
+            });
+          },
+          // threshold 0 + a small bottom inset: a section reveals as soon as
+          // its top edge enters the viewport, so the heading animates in well
+          // before the (un-animated) job content scrolls into the readable area.
+          { threshold: 0, rootMargin: '0px 0px -12% 0px' }
+        );
+        reveals.forEach((el) => io.observe(el));
+      };
+
+      // Gate reveals on fonts being ready so the Fraunces heading and the Inter
+      // body animate together in their final fonts — otherwise the heading swaps
+      // in a beat after the body and looks out of sync. Falls back after 1.2s in
+      // case the font-loading promise never resolves.
+      if ('fonts' in document) {
+        let started = false;
+        const start = () => {
+          if (started) return;
+          started = true;
+          setupReveals();
+        };
+        document.fonts.ready.then(start);
+        window.setTimeout(start, 1200);
+      } else {
+        setupReveals();
+      }
+
+      // Scroll-linked effects: progress bar, sticky header, glow parallax,
+      // and scroll-direction class on <body>. Batched into one rAF tick.
+      const header = document.getElementById('site-header')!;
+      const bar = document.getElementById('scroll-bar')!;
+      const glowOne = document.querySelector<HTMLElement>('.bg-glow--one');
+      const glowTwo = document.querySelector<HTMLElement>('.bg-glow--two');
+
+      let lastY = window.scrollY;
+      let ticking = false;
+
+      const update = () => {
+        const y = window.scrollY;
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docH > 0 ? y / docH : 0;
+
+        bar.style.transform = `scaleX(${progress})`;
+        header.classList.toggle('is-scrolled', y > 24);
+
+        if (y > lastY + 2) document.body.dataset.scroll = 'down';
+        else if (y < lastY - 2) document.body.dataset.scroll = 'up';
+
+        if (!prefersReduced) {
+          // Use the standalone `translate` property so it composes with the
+          // `drift` keyframe animation (which drives `transform`) instead of
+          // overriding it.
+          if (glowOne) glowOne.style.translate = `0 ${y * 0.18}px`;
+          if (glowTwo) glowTwo.style.translate = `0 ${y * -0.12}px`;
+        }
+
+        lastY = y;
+        ticking = false;
+      };
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (!ticking) {
+            requestAnimationFrame(update);
+            ticking = true;
+          }
+        },
+        { passive: true }
+      );
+      update();
+
+      // Map modal
+      const mapModal = document.getElementById('map-modal') as HTMLDialogElement | null;
+      const mapTrigger = document.querySelector<HTMLButtonElement>('.map-trigger');
+      if (mapModal && mapTrigger) {
+        mapTrigger.addEventListener('click', () => mapModal.showModal());
+        mapModal
+          .querySelector<HTMLButtonElement>('.map-modal-close')
+          ?.addEventListener('click', () => mapModal.close());
+        // Click on the backdrop (outside the content) closes it.
+        mapModal.addEventListener('click', (e) => {
+          if (e.target === mapModal) mapModal.close();
+        });
+      }
+    </script>
+
+    <script>
+      // Background particle constellation — drifting nodes linked by faint lines.
+      (() => {
+        const canvas = document.getElementById('bg-particles') as HTMLCanvasElement | null;
+        if (!canvas) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        const colors = ['129, 140, 248', '56, 189, 248']; // indigo, cyan
+        let w = 0, h = 0, dpr = 1, linkDist = 0, raf = 0;
+        let dots: { x: number; y: number; vx: number; vy: number; r: number; c: string }[] = [];
+
+        const resize = () => {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = canvas.width = Math.floor(window.innerWidth * dpr);
+          h = canvas.height = Math.floor(window.innerHeight * dpr);
+          canvas.style.width = window.innerWidth + 'px';
+          canvas.style.height = window.innerHeight + 'px';
+          linkDist = 145 * dpr;
+          const count = Math.round(Math.min(95, (window.innerWidth * window.innerHeight) / 18000));
+          dots = Array.from({ length: count }, () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.22 * dpr,
+            vy: (Math.random() - 0.5) * 0.22 * dpr,
+            r: (Math.random() * 1.5 + 0.6) * dpr,
+            c: colors[Math.random() < 0.5 ? 0 : 1],
+          }));
+        };
+
+        const draw = () => {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < dots.length; i++) {
+            const p = dots[i];
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+            for (let j = i + 1; j < dots.length; j++) {
+              const q = dots[j];
+              const dx = p.x - q.x, dy = p.y - q.y;
+              const d2 = dx * dx + dy * dy;
+              if (d2 < linkDist * linkDist) {
+                const a = (1 - Math.sqrt(d2) / linkDist) * 0.22;
+                ctx.strokeStyle = `rgba(${p.c}, ${a})`;
+                ctx.lineWidth = dpr;
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(q.x, q.y);
+                ctx.stroke();
+              }
+            }
+          }
+          for (const p of dots) {
+            ctx.fillStyle = `rgba(${p.c}, 0.5)`;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          raf = requestAnimationFrame(draw);
+        };
+
+        const start = () => { if (!raf) raf = requestAnimationFrame(draw); };
+        const stop = () => { if (raf) { cancelAnimationFrame(raf); raf = 0; } };
+
+        resize();
+        start();
+        window.addEventListener('resize', () => { stop(); resize(); start(); }, { passive: true });
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stop(); else start();
+        });
+      })();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  /* ===== Reset ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  ::selection {
+    background: rgba(99, 102, 241, 0.35);
+    color: #fff;
+  }
+
+  /* Keyboard focus ring (only for keyboard users, not mouse clicks) */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+</style>
+
+<style>
+  /* ===== Tokens ===== */
+  :root {
+    --bg:          #0a0a0f;
+    --bg-elev:     #111118;
+    --bg-card:     rgba(255, 255, 255, 0.025);
+    --text:        #ededf2;
+    --text-soft:   #b4b4c0;
+    --text-muted:  #74748a;
+    --border:      rgba(255, 255, 255, 0.08);
+    --border-soft: rgba(255, 255, 255, 0.05);
+    --accent:      #818cf8;
+    --accent-2:    #38bdf8;
+    --accent-glow: rgba(129, 140, 248, 0.5);
+
+    --sans: 'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --serif: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+
+    --max-w: 760px;
+    --px: clamp(1.1rem, 5vw, 1.5rem);
+  }
+
+  /* ===== Base ===== */
+  :global(body) {
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-soft);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  a { color: inherit; }
+  strong { color: var(--text); font-weight: 600; }
+
+  /* ===== Ambient background ===== */
+  .bg-grid {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background-image:
+      linear-gradient(to right, var(--border-soft) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--border-soft) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 30%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 30%, transparent 75%);
+  }
+
+  .bg-glow {
+    position: fixed;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.45;
+    pointer-events: none;
+  }
+  /* Particle constellation */
+  .bg-particles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.7;
+  }
+  .bg-glow--one {
+    top: -18vh;
+    left: -10vw;
+    width: 50vw;
+    height: 50vw;
+    max-width: 620px;
+    max-height: 620px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.55), transparent 65%);
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+  .bg-glow--two {
+    top: 4vh;
+    right: -14vw;
+    width: 46vw;
+    height: 46vw;
+    max-width: 560px;
+    max-height: 560px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.4), transparent 65%);
+    animation: drift 26s ease-in-out infinite alternate-reverse;
+  }
+
+  @keyframes drift {
+    from { transform: translate(0, 0) scale(1); }
+    to   { transform: translate(40px, 50px) scale(1.12); }
+  }
+
+  /* ===== Scroll progress ===== */
+  .scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    z-index: 150;
+    pointer-events: none;
+  }
+  .scroll-progress span {
+    display: block;
+    height: 100%;
+    width: 100%;
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    box-shadow: 0 0 10px -1px var(--accent-glow);
+    will-change: transform;
+  }
+
+  /* ===== Skip link ===== */
+  .skip-link {
+    position: fixed;
+    top: -100%;
+    left: 1rem;
+    background: var(--accent);
+    color: #0a0a0f;
+    padding: 0.5rem 1rem;
+    border-radius: 0 0 6px 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 200;
+    transition: top 0.15s;
+  }
+  .skip-link:focus { top: 0; }
+
+  /* ===== Layout ===== */
+  .container {
+    max-width: var(--max-w);
+    margin-inline: auto;
+    padding-inline: var(--px);
+  }
+
+  /* ===== Header ===== */
+  #site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding-block: 0.85rem;
+    transition: background 0.3s, box-shadow 0.3s, border-color 0.3s;
+    border-bottom: 1px solid transparent;
+  }
+  #site-header.is-scrolled {
+    background: rgba(10, 10, 15, 0.72);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border-bottom-color: var(--border);
+  }
+
+  .nav-inner {
+    max-width: var(--max-w);
+    margin-inline: auto;
+    padding-inline: var(--px);
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  /* Logo mark */
+  .nav-brand {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.2s, filter 0.2s;
+  }
+  .nav-brand img {
+    display: block;
+    height: 76px;
+    width: auto;
+    /* logo has transparent padding; pull it in so the header stays compact */
+    margin-block: -18px;
+    /* glyph sits low in its canvas — nudge up to optically center with links */
+    transform: translateY(-3px);
+    filter: drop-shadow(0 0 12px rgba(129, 140, 248, 0.25));
+    transition: filter 0.2s;
+  }
+  .nav-brand:hover { transform: translateY(-1px); }
+  .nav-brand:hover img { filter: drop-shadow(0 0 18px rgba(129, 140, 248, 0.45)); }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.4rem;
+    margin-left: auto;
+  }
+  .nav-links a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--text-soft);
+    transition: color 0.18s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1.5px;
+    background: var(--accent);
+    transition: width 0.22s ease;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a:hover::after { width: 100%; }
+
+  /* ===== Hero ===== */
+  .hero {
+    display: flex;
+    align-items: center;
+    padding-block: 2.25rem 4.5rem;
+  }
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+    width: 100%;
+  }
+
+  .hero-name {
+    font-family: var(--serif);
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 450;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    background: linear-gradient(180deg, #ffffff 30%, #a9a9c4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-block: 0.3rem 0.1rem;
+  }
+  .hero-role {
+    font-size: clamp(1.1rem, 3.5vw, 1.5rem);
+    font-weight: 500;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+  .hero-role .sep { color: var(--accent); margin-inline: 0.15rem; }
+
+  .hero-bio {
+    font-size: clamp(1.45rem, 4.5vw, 2.25rem);
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-top: 0.6rem;
+  }
+  .hero-bio-accent {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-ctas {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 0.9rem;
+  }
+
+  .cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #0a0a0f;
+    text-decoration: none;
+    padding: 0.7rem 1.3rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 8px 30px -10px var(--accent-glow);
+    transition: transform 0.18s, box-shadow 0.18s;
+  }
+  .cta-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 38px -10px var(--accent-glow);
+  }
+  .cta-icon { transition: transform 0.18s; }
+  .cta-primary:hover .cta-icon { transform: translateY(2px); }
+
+  .cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    color: var(--text);
+    text-decoration: none;
+    padding: 0.7rem 1.3rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    transition: border-color 0.18s, background 0.18s, transform 0.18s;
+  }
+  .cta-secondary:hover {
+    border-color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.04);
+    transform: translateY(-2px);
+  }
+
+  /* ===== Sections ===== */
+  .section {
+    padding-block: 3.5rem;
+    position: relative;
+  }
+
+  .section-label {
+    font-family: var(--serif);
+    font-size: clamp(2.1rem, 5.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.015em;
+    text-transform: none;
+    color: var(--text);
+    margin-bottom: 2.75rem;
+  }
+
+  /* ===== Scroll reveal ===== */
+  /* Section header (the label) fades/rises; re-triggers on scroll up & down. */
+  .reveal .section-label {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+  .reveal.revealed .section-label {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Staggered children: each rises in sequence after its section reveals. */
+  .stagger-item {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.5s ease,
+      transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal.revealed .stagger-item {
+    opacity: 1;
+    transform: translateY(0);
+    /* index-based delay set via --stagger on each item, capped so long
+       sections don't trail off with an excessive delay */
+    transition-delay: calc(min(var(--stagger, 0), 9) * 60ms + 70ms);
+  }
+
+  /* Any reveal content without explicit stagger still fades in as a block.
+     The job header is included so the company line never appears ahead of
+     its section heading. */
+  .reveal :where(.about-text, .patent-card, .contact-heading, .contact-intro, .job-header, .role-card) {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    transition-delay: 0.05s;
+  }
+  .reveal.revealed :where(.about-text, .patent-card, .contact-heading, .contact-intro, .job-header, .role-card) {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== About ===== */
+  .about-text {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    max-width: 62ch;
+    color: var(--text-soft);
+    letter-spacing: -0.003em;
+  }
+  .about-text strong { color: var(--text); }
+
+  /* Highlighted keywords in experience copy */
+  .kw {
+    color: var(--accent-2);
+    font-weight: 500;
+  }
+
+  /* ===== Experience timeline =====
+     Node positions are fixed (logo radius / marker radius) and shared between
+     the nodes and the rails via these variables, so rails always start and end
+     exactly on the dots regardless of text height. */
+  .timeline {
+    position: relative;
+    --branch: 2rem;          /* length of the branch connector */
+    --node-y: 23px;          /* company node centre = logo radius (logo 46px) */
+    --marker-top: 1.3rem;    /* sub-role marker top offset within a card */
+    --marker-r: 13px;        /* sub-role marker radius (marker 26px) */
+    --marker-y: calc(var(--marker-top) + var(--marker-r)); /* marker centre */
+    --sub-gap: 1.75rem;      /* vertical gap between sub-role cards */
+    --rail-x: -2.25rem;      /* nested rail x, relative to a sub-role */
+  }
+
+  .job {
+    position: relative;
+    padding-left: var(--branch);
+    padding-bottom: 3.5rem;
+  }
+  .job:last-child { padding-bottom: 0; }
+
+  /* Outer rail: one segment per company, running from its own node down to the
+     next company's node. The last company draws nothing (rail ends on it). */
+  .job:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: var(--node-y);
+    bottom: calc(-1 * var(--node-y));
+    width: 2px;
+    border-radius: 2px;
+    /* Layer 1: static accent rail. Layer 2: travelling pulse band. */
+    background:
+      linear-gradient(to bottom, var(--accent), rgba(129, 140, 248, 0.18)),
+      linear-gradient(to bottom, transparent, var(--accent), transparent);
+    background-size: 100% 100%, 100% 32%;
+    background-repeat: no-repeat;
+    background-position: 0 0, 0 -55%;
+    filter: drop-shadow(0 0 5px var(--accent-glow));
+    animation: rail-pulse 3.8s linear infinite 0.8s;
+    animation-play-state: paused;
+  }
+  /* Rail draws in from the top (the node) when the section reveals. */
+  .reveal .job:not(:last-child)::before {
+    transform: scaleY(0);
+    transform-origin: top center;
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+  }
+  .reveal.revealed .job:not(:last-child)::before {
+    transform: scaleY(1);
+    animation-play-state: running;
+  }
+
+  /* Travelling glow band — moves layer 2 down the rail and out. */
+  @keyframes rail-pulse {
+    0%   { background-position: 0 0, 0 -55%; }
+    100% { background-position: 0 0, 0 155%; }
+  }
+
+  /* Company identity: logo + name/title. The logo is the timeline node,
+     linked to the rail by a short branch connector. align-items:flex-start
+     keeps the logo top fixed so its centre (--node-y) is content-independent. */
+  .job-id {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+  }
+  /* Branch connector: fades from the rail into an accent near the logo. */
+  .job-id::before {
+    content: '';
+    position: absolute;
+    top: var(--node-y);
+    right: 100%;
+    width: var(--branch);
+    height: 1.5px;
+    background: linear-gradient(to right, var(--border), rgba(129, 140, 248, 0.55));
+    transform: translateY(-50%);
+    transition: background 0.2s;
+  }
+  .job:hover .job-id::before {
+    background: linear-gradient(to right, rgba(129, 140, 248, 0.5), var(--accent));
+  }
+  /* Junction dot where the branch meets the rail. */
+  .job-id::after {
+    content: '';
+    position: absolute;
+    top: var(--node-y);
+    right: calc(100% + var(--branch));
+    width: 9px;
+    height: 9px;
+    margin-right: -4.5px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 1.5px solid var(--accent);
+    box-shadow: 0 0 10px -1px var(--accent-glow);
+    transform: translateY(-50%);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .job:hover .job-id::after {
+    transform: translateY(-50%) scale(1.25);
+    box-shadow: 0 0 16px 0 var(--accent-glow);
+  }
+
+  .job-logo {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #fff;
+    border: 1px solid var(--border);
+    box-shadow:
+      0 0 0 1px rgba(129, 140, 248, 0.12),
+      0 10px 24px -12px rgba(0, 0, 0, 0.85);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .job:hover .job-logo {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow:
+      0 0 0 1px var(--accent),
+      0 16px 30px -12px var(--accent-glow);
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .job-company {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: -0.01em;
+    margin-bottom: 0.25rem;
+  }
+
+  .job-title {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+  }
+  .job-promo { color: var(--accent); font-weight: 500; }
+  .job-meta-inline { color: var(--text-muted); }
+
+  .job-dates {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0.25rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg-card);
+  }
+
+  /* Bullet list */
+  .bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .bullets li {
+    font-size: 0.945rem;
+    line-height: 1.65;
+    padding-left: 1.4rem;
+    position: relative;
+    color: var(--text-soft);
+  }
+  .bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    border: 1px solid var(--accent);
+  }
+
+  /* Single-role card (Overjet) — mirrors the Afiniti role cards. */
+  .role-card {
+    padding: 1.3rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-card);
+    transition: border-color 0.2s, background 0.2s, transform 0.2s;
+  }
+  .role-card:hover {
+    border-color: rgba(129, 140, 248, 0.35);
+    background: rgba(255, 255, 255, 0.04);
+    transform: translateX(2px);
+  }
+
+  /* Afiniti sub-roles — nested timeline (L4 → L1 progression) */
+  .sub-roles {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sub-gap);
+    margin-top: 1.5rem;
+    padding-left: 2.25rem;
+  }
+
+  .sub-role {
+    position: relative;
+    padding: 1.3rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-card);
+    transition: border-color 0.2s, background 0.2s, transform 0.2s;
+  }
+  /* Nested rail: one segment per role, from its own marker down to the next
+     role's marker. The last role draws nothing, so the rail ends on it. */
+  .sub-role:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: calc(var(--rail-x) - 1px);
+    top: var(--marker-y);
+    bottom: calc(-1 * (var(--sub-gap) + var(--marker-y)));
+    width: 2px;
+    border-radius: 2px;
+    background:
+      linear-gradient(to bottom, rgba(129, 140, 248, 0.5), rgba(129, 140, 248, 0.2)),
+      linear-gradient(to bottom, transparent, var(--accent), transparent);
+    background-size: 100% 100%, 100% 45%;
+    background-repeat: no-repeat;
+    background-position: 0 0, 0 -55%;
+    filter: drop-shadow(0 0 4px var(--accent-glow));
+    animation: rail-pulse 4.4s linear infinite 2.4s;
+    animation-play-state: paused;
+  }
+  .reveal .sub-role:not(:last-child)::after {
+    transform: scaleY(0);
+    transform-origin: top center;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s;
+  }
+  .reveal.revealed .sub-role:not(:last-child)::after {
+    transform: scaleY(1);
+    animation-play-state: running;
+  }
+  /* Connector from the rail to each card — gradient + draw-in from the rail */
+  .sub-role::before {
+    content: '';
+    position: absolute;
+    top: var(--marker-y);
+    left: var(--rail-x);
+    width: calc(-1 * var(--rail-x));
+    height: 1.5px;
+    background: linear-gradient(to right, rgba(129, 140, 248, 0.6), var(--border));
+    transform-origin: left center;
+    transition: background 0.2s;
+  }
+  .reveal .sub-role::before { transform: scaleX(0); }
+  .reveal.revealed .sub-role::before {
+    transform: scaleX(1);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1)
+      calc(min(var(--stagger, 0), 9) * 60ms + 220ms), background 0.2s;
+  }
+  .sub-role:hover {
+    border-color: rgba(129, 140, 248, 0.35);
+    background: rgba(255, 255, 255, 0.04);
+    transform: translateX(2px);
+  }
+  .sub-role:hover::before {
+    background: linear-gradient(to right, var(--accent), rgba(129, 140, 248, 0.4));
+  }
+
+  /* Level marker sitting on the nested rail */
+  .sub-role-marker {
+    position: absolute;
+    top: var(--marker-top);
+    left: calc(var(--rail-x) - var(--marker-r));
+    display: grid;
+    place-items: center;
+    width: calc(var(--marker-r) * 2);
+    height: calc(var(--marker-r) * 2);
+    border-radius: 50%;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--accent);
+    background: var(--bg-elev);
+    border: 1px solid rgba(129, 140, 248, 0.4);
+    box-shadow: 0 0 0 4px var(--bg), 0 0 14px -3px var(--accent-glow);
+    transition: color 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
+    z-index: 1;
+  }
+  .sub-role:hover .sub-role-marker {
+    color: #0a0a0f;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    border-color: transparent;
+    box-shadow: 0 0 0 4px var(--bg), 0 0 18px -2px var(--accent-glow);
+  }
+
+  .sub-role-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .sub-role-title {
+    font-size: 0.975rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .sub-role-dates {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* ===== Patent ===== */
+  .patent-card {
+    position: relative;
+    display: flex;
+    gap: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.75rem;
+    background:
+      linear-gradient(135deg, rgba(129, 140, 248, 0.07), rgba(56, 189, 248, 0.03)),
+      var(--bg-card);
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .patent-card:hover {
+    border-color: rgba(129, 140, 248, 0.4);
+    transform: translateY(-2px);
+  }
+
+  .patent-badge {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    color: var(--accent);
+    background: rgba(129, 140, 248, 0.12);
+    border: 1px solid rgba(129, 140, 248, 0.25);
+  }
+
+  .patent-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .patent-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.45;
+    margin-bottom: 0.75rem;
+  }
+  .patent-meta {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+  .patent-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    background: rgba(129, 140, 248, 0.12);
+    border: 1px solid rgba(129, 140, 248, 0.4);
+    border-radius: 6px;
+    padding: 0.12rem 0.55rem;
+    margin-right: 0.5rem;
+    transition: color 0.18s, border-color 0.18s, background 0.18s, transform 0.18s, box-shadow 0.18s;
+  }
+  .patent-tag:hover {
+    border-color: var(--accent);
+    background: rgba(129, 140, 248, 0.22);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px -6px var(--accent-glow);
+  }
+  .patent-tag-icon {
+    width: 11px;
+    height: 11px;
+    opacity: 0.85;
+    transition: transform 0.18s;
+  }
+  .patent-tag:hover .patent-tag-icon { transform: translate(1px, -1px); }
+
+  /* ===== Skills ===== */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem 3rem;
+  }
+
+  .skill-group-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .skill-tags span {
+    font-size: 0.83rem;
+    color: var(--text-soft);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 0.35rem 0.8rem;
+    border-radius: 8px;
+    line-height: 1.5;
+    transition: border-color 0.18s, color 0.18s, background 0.18s, transform 0.18s;
+    cursor: default;
+  }
+  .skill-tags span:hover {
+    color: var(--text);
+    border-color: rgba(129, 140, 248, 0.45);
+    background: rgba(129, 140, 248, 0.08);
+    transform: translateY(-2px);
+  }
+
+  /* ===== Contact ===== */
+  .contact-wrap {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 3rem;
+    align-items: start;
+  }
+  .contact-heading {
+    font-family: var(--serif);
+    font-size: clamp(1.55rem, 4vw, 2rem);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text);
+    letter-spacing: -0.01em;
+    margin-bottom: 0.9rem;
+  }
+  .contact-intro {
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    line-height: 1.6;
+  }
+
+  .contact-list {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--bg-card);
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+    color: var(--text);
+    border-bottom: 1px solid var(--border-soft);
+    transition: background 0.18s;
+  }
+  .contact-item:last-child { border-bottom: none; }
+  .contact-item:hover { background: rgba(129, 140, 248, 0.06); }
+
+  .contact-icon {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--text-soft);
+    transition: color 0.18s, transform 0.18s;
+  }
+  .contact-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .contact-item:hover .contact-icon {
+    color: var(--accent);
+    transform: scale(1.08);
+  }
+
+  .contact-value {
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    transition: color 0.18s;
+    margin-right: auto;
+  }
+  .contact-item:hover .contact-value { color: var(--text); }
+
+  .contact-arrow {
+    color: var(--text-muted);
+    transition: transform 0.18s, color 0.18s;
+  }
+  .contact-item:hover .contact-arrow {
+    color: var(--accent);
+    transform: translate(3px, -3px);
+  }
+
+  /* ===== Map trigger + modal ===== */
+  .map-trigger {
+    font: inherit;
+    color: #fbbf24;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-weight: 500;
+    border-bottom: 1px dashed rgba(251, 191, 36, 0.5);
+    transition: color 0.18s, border-color 0.18s;
+  }
+  .map-trigger:hover {
+    color: #fcd34d;
+    border-bottom-color: #fcd34d;
+  }
+
+  .map-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--bg-elev);
+    width: min(95vw, 1400px);
+    max-height: 92vh;
+    overflow: visible;
+    box-shadow: 0 30px 90px -20px rgba(0, 0, 0, 0.85);
+  }
+  .map-modal::backdrop {
+    background: rgba(5, 5, 8, 0.72);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+  .map-modal img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 92vh;
+    object-fit: contain;
+    border-radius: 16px;
+  }
+  .map-modal-close {
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.8);
+    transition: color 0.18s, border-color 0.18s, transform 0.18s;
+  }
+  .map-modal-close:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    transform: scale(1.08);
+  }
+  .map-modal[open] { animation: modal-in 0.22s ease both; }
+  .map-modal[open]::backdrop { animation: backdrop-in 0.22s ease both; }
+  @keyframes modal-in {
+    from { opacity: 0; transform: scale(0.96) translateY(8px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @keyframes backdrop-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    margin-top: 3rem;
+    border-top: 1px solid var(--border-soft);
+    padding-block: 1.5rem;
+  }
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem 1.5rem;
+    flex-wrap: wrap;
+  }
+  .footer-copy {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+  .footer-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .footer-links a {
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    text-decoration: none;
+    transition: color 0.18s;
+  }
+  .footer-links a:hover { color: var(--accent); }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 680px) {
+    .nav-links { gap: 1.1rem; }
+    .nav-links a { font-size: 0.8rem; }
+  }
+
+  @media (max-width: 560px) {
+    .hero { padding-block: 1.5rem 2rem; }
+    .section { padding-block: 2.75rem; }
+
+    .job-header { flex-direction: column; gap: 0.6rem; }
+    .sub-role-header { flex-direction: column; gap: 0.35rem; }
+
+    .job-logo { width: 40px; height: 40px; }
+
+    /* Smaller nodes + tighter rails on small screens — drive everything
+       through the shared timeline variables so rails stay aligned. */
+    .timeline {
+      --node-y: 20px;        /* logo 40px radius */
+      --marker-top: 1.15rem;
+      --marker-r: 12px;
+      --rail-x: -1.6rem;
+    }
+    .sub-roles { padding-left: 1.6rem; }
+    .sub-role { padding: 1.15rem 1.2rem; }
+
+    .skills-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+    .patent-card { flex-direction: column; gap: 1rem; padding: 1.4rem; }
+
+    .contact-wrap { grid-template-columns: 1fr; gap: 1.75rem; }
+
+    .contact-item {
+      gap: 0.85rem;
+      padding: 0.9rem 1rem;
+    }
+    .contact-value { font-size: 0.88rem; }
+  }
+
+  /* ===== Reduced motion ===== */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+    .reveal,
+    .reveal .section-label,
+    .stagger-item,
+    .reveal :where(.about-text, .patent-card, .contact-heading, .contact-intro) {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    .bg-glow { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
